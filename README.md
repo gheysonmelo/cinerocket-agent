@@ -2,7 +2,7 @@
 
 Agente que permite a usuários **não técnicos** fazer perguntas em linguagem natural sobre o catálogo de filmes da CineData Analytics. Ele converte a pergunta em SQL, consulta a **camada Gold** (SQLite) em tempo real e responde em português.
 
-> Atividade GenAI — Rocket Lab 2026 (Visagio)
+> Atividade GenAI — Rocket Lab 2026 (Visagio)!
 
 ## Stack
 
